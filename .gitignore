@@ -1,0 +1,19 @@
+# Java / Gradle / Maven
+target/
+build/
+.gradle/
+*.class
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins*
+.packages
+app/build/
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+# Secrets
+.env
+*.pem
+application-local.yml
